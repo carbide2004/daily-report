@@ -1,0 +1,35 @@
+{
+  "technology": [
+    "http://www.36kr.com/feed",
+    "https://www.ithome.com/rss/",
+    "http://tech.sina.com.cn/rss/roll.xml",
+    "https://www.cnbeta.com/backend.php"
+  ],
+  "finance": [
+    "http://finance.sina.com.cn/roll/index.xml",
+    "https://www.wallstreetcn.com/rss",
+    "http://fund.eastmoney.com/news/rss.xml",
+    "https://finance.qq.com/rss_newindex.xml"
+  ],
+  "healthcare": [
+    "http://health.sina.com.cn/rss/index.xml",
+    "https://www.dxy.cn/rss.xml",
+    "http://med.sina.com.cn/rss/index.xml"
+  ],
+  "automotive": [
+    "http://auto.sina.com.cn/rss/roll.xml",
+    "https://auto.qq.com/rss_newindex.xml",
+    "http://auto.sohu.com/rss/all.xml"
+  ],
+  "energy": [
+    "http://energy.people.com.cn/rss/index.xml",
+    "https://www.in-en.com/rss.xml",
+    "http://ny.people.com.cn/rss/index.xml"
+  ],
+  "general": [
+    "http://rss.xinhuanet.com/rss/news.xml",
+    "http://www.people.com.cn/rss/index.xml",
+    "http://rss.cctv.com/rss/news.xml",
+    "https://www.thepaper.cn/rss.jsp"
+  ]
+}
